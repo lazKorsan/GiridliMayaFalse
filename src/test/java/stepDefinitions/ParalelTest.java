@@ -13,7 +13,7 @@ import java.net.MalformedURLException;
 import java.net.URL;
 
 public class ParalelTest {
-    static WebDriver driver;
+    public static WebDriver driver;
 
     @Test
     public void TC_01() throws MalformedURLException {

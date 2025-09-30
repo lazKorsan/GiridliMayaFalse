@@ -33,7 +33,7 @@ public class GridDriverManage {
         chromeOptions.merge(capabilities);
 
         try {
-            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl")), chromeOptions);
+            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl", "chrome")), chromeOptions);
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }
@@ -55,7 +55,7 @@ public class GridDriverManage {
         firefoxOptions.merge(capabilities);
 
         try {
-            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl")), firefoxOptions);
+            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl", "chrome")), firefoxOptions);
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }
@@ -77,7 +77,7 @@ public class GridDriverManage {
         edgeOptions.merge(capabilities);
 
         try {
-            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl")), edgeOptions);
+            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl", "chrome")), edgeOptions);
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }
@@ -100,7 +100,7 @@ public class GridDriverManage {
         chromeOptions.merge(capabilities);
 
         try {
-            driver = new RemoteWebDriver(new URL(ConfigReader.getProperty("remoteUrl")), chromeOptions);
+            driver = new RemoteWebDriver(new URL(ConfigReader.getProperty("remoteUrl", "chrome")), chromeOptions);
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }
@@ -118,7 +118,7 @@ public class GridDriverManage {
         ieOptions.merge(capabilities);
 
         try {
-            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl")), ieOptions);
+            driver = new RemoteWebDriver( new URL(ConfigReader.getProperty("remoteUrl", "chrome")), ieOptions);
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }

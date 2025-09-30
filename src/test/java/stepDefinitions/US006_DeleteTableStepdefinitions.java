@@ -1,6 +1,5 @@
 package stepDefinitions;
 
-import com.mysql.cj.Query;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import utilities.DatabaseUtility;
@@ -24,5 +23,6 @@ public class US006_DeleteTableStepdefinitions {
 
 
     }
+
 
 }

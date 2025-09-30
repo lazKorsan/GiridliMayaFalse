@@ -1,5 +1,6 @@
 package TestNG_MySql_Sorgulari;
 
+import org.json.JSONObject;
 import org.testng.annotations.Test;
 import utilities.DatabaseUtility;
 import utilities.JDBCReusableMethods;
@@ -34,6 +35,16 @@ public class US001 {
         DatabaseUtility.executeUpdate(query);
 
 
+    }
+
+    @Test
+    public void TC05(){
+        JSONObject data=new JSONObject();
+        data.put("title","Ahmet");
+        data.put("body","Merhaba");
+        data.put("userId",1);
+
+        System.out.println(data);
     }
 
 }

@@ -4,8 +4,10 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import utilities.Driver;
 
-import static stepDefinitions.Hooks.driver;
+
+import static stepDefinitions.ParalelTest.driver;
 
 public class AdminPages {
 

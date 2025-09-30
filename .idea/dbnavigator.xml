@@ -90,7 +90,7 @@ select * from aaxyzt;]]></console>
           <token-type value="" />
           <token-config-file value="" />
           <token-profile value="" />
-          <session-user value="u201212290_qaloanuser@85.98.218.3" />
+          <session-user value="u201212290_qaloanuser@88.245.95.18" />
         </database>
         <properties>
           <auto-commit value="false" />

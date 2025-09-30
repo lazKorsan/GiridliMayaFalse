@@ -6,12 +6,12 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
         features = "src/test/resources", // Özellik dosyalarınızın yolu
         glue = "stepDefinitions", // Adım tanımları ve hooks class'inin oldugu paketiniz
-        tags = "@testilo", // Çalıştırılacak testlerin etiketleri
+        tags = "@JSON", // Çalıştırılacak testlerin etiketleri
         plugin = {"pretty", "html:target/cucumber-reports.html",
                 "json:target/cucumber.json"},
         monochrome = false
 )
-public class runnerJSON extends AbstractTestNGCucumberTests {
+public class Runner_JSON extends AbstractTestNGCucumberTests {
     // Burada herhangi bir özel kod bulunmasına gerek yok
 }
 

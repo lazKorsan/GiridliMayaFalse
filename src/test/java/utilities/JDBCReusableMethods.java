@@ -15,9 +15,9 @@ public class JDBCReusableMethods {
 
     public static void createConnection(){
 
-        String URL = ConfigReader.getProperty("URL");
-        String USERNAME = ConfigReader.getProperty("USERNAME");
-        String PASSWORD = ConfigReader.getProperty("PASSWORD");
+        String URL = ConfigReader.getProperty("URL", "chrome");
+        String USERNAME = ConfigReader.getProperty("USERNAME", "chrome");
+        String PASSWORD = ConfigReader.getProperty("PASSWORD", "chrome");
 
         try {
             connection = DriverManager.getConnection(URL,USERNAME,PASSWORD);
@@ -30,9 +30,9 @@ public class JDBCReusableMethods {
 
     public static Connection getConnection(){
 
-        String URL = ConfigReader.getProperty("URL");
-        String USERNAME = ConfigReader.getProperty("USERNAME");
-        String PASSWORD = ConfigReader.getProperty("PASSWORD");
+        String URL = ConfigReader.getProperty("URL", "chrome");
+        String USERNAME = ConfigReader.getProperty("USERNAME", "chrome");
+        String PASSWORD = ConfigReader.getProperty("PASSWORD", "chrome");
 
         try {
             connection = DriverManager.getConnection(URL,USERNAME,PASSWORD);
